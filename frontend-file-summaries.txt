@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Root application component that composes all page sections (Navigation, Hero, Services, About, WhyChooseUs, Testimonials, Contact, Footer) in a single-page layout with dark navy background.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend integration — `useGetContactSubmissions` fetches stored submissions and `useSubmitContactForm` is a mutation that persists contact form data to the canister.",
+  "frontend/src/hooks/useScrollAnimation.ts": "Custom hook using IntersectionObserver to trigger CSS-based entrance animations (fade-in, slide-up) when elements scroll into the viewport.",
+  "frontend/src/components/Navigation.tsx": "Sticky top navigation bar with UpSmart Solutions logo, smooth-scroll nav links, a \"Get a Quote\" CTA button, scroll-aware background blur, and a responsive mobile hamburger menu.",
+  "frontend/src/components/Hero.tsx": "Full-screen hero section with animated entrance effects, headline/subheadline, dual CTA buttons, trust badges, and a stats grid — layered over the generated hero background image with gradient overlays.",
+  "frontend/src/components/Services.tsx": "Services section displaying 8 service cards in a responsive 4-column grid with scroll-triggered staggered animations, gradient icons, and hover effects.",
+  "frontend/src/components/About.tsx": "Two-column About section with company description, mission/vision/values pillars, a values checklist, and the generated illustration image with floating stat badges.",
+  "frontend/src/components/WhyChooseUs.tsx": "Eight-item competitive advantages grid with scroll-triggered animations, teal icon tiles, and a dot-pattern background for visual distinction.",
+  "frontend/src/components/Testimonials.tsx": "Four testimonial cards in a responsive grid with star ratings, gradient quote icons, and author avatars — each with scroll-triggered entrance animations.",
+  "frontend/src/components/Contact.tsx": "Contact section with a validated form (Name, Email, Subject, Message) wired to the backend `submitContactForm` mutation, contact details panel, success state, and inline error handling.",
+  "frontend/src/components/Footer.tsx": "Multi-column footer with brand logo, quick links, services list, contact info, social media icons, a CTA banner, and the required caffeine.ai attribution with UTM tracking.",
+  "frontend/src/index.css": "Global styles importing Plus Jakarta Sans and Inter fonts, defining OKLCH color tokens for the dark navy/teal design system, and setting smooth scroll behavior.",
+  "frontend/tailwind.config.js": "Extended Tailwind config with custom navy/teal/cyan/slate color palette, Plus Jakarta Sans display font, custom shadow utilities, and entrance animation keyframes."
+}

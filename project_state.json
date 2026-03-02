@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Rebuild the upsmartsolutions.com website with the latest technologies.",
+  "architectural_notes": [
+    "Target site: upsmartsolutions.com — rebuild with latest technologies"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract smart technology hero background with dark navy blue tones, glowing cyan circuit lines and geometric network nodes (hero-bg.dim_1920x1080.png)\n- UpSmart Solutions company logo with a modern tech icon (lightning bolt or connected nodes) and wordmark in white and cyan on transparent background (logo.dim_400x120.png)\n- Abstract illustration of a professional tech consulting team working with digital interfaces, flat design style in navy and teal tones (about-illustration.dim_800x600.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-a-bold-headline-subheadline-and-a-prominent-call-to-action-button-e-g-get-started-or-contact-us-include-a-background-with-visual-interest-such-as-a-gradient-or-abstract-tech-themed-image",
+      "title": "Create a Hero section with a bold headline, subheadline, and a prominent call-to-action button (e.g., 'Get Started' or 'Contact Us'). Include a background with visual interest such as a gradient or abstract tech-themed image.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-sticky-top-navigation-bar-with-the-company-logo-name-upsmart-solutions-navigation-links-home-services-about-contact-and-a-get-a-quote-or-contact-us-cta-button-navigation-should-collapse-into-a-hamburger-menu-on-mobile",
+      "title": "Create a sticky top navigation bar with the company logo/name 'UpSmart Solutions', navigation links (Home, Services, About, Contact), and a 'Get a Quote' or 'Contact Us' CTA button. Navigation should collapse into a hamburger menu on mobile.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-showcasing-the-company-s-core-offerings-e-g-it-solutions-smart-technology-consulting-support-each-service-should-have-an-icon-title-and-brief-description-displayed-in-a-responsive-card-grid",
+      "title": "Create a Services section showcasing the company's core offerings (e.g., IT Solutions, Smart Technology, Consulting, Support). Each service should have an icon, title, and brief description displayed in a responsive card grid.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-section-with-a-brief-company-description-mission-statement-and-a-list-of-key-values-or-differentiators-include-a-supporting-illustration-or-image-alongside-the-text",
+      "title": "Create an About Us section with a brief company description, mission statement, and a list of key values or differentiators. Include a supporting illustration or image alongside the text.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-why-choose-us-features-section-highlighting-competitive-advantages-e-g-expert-team-24-7-support-proven-results-innovative-solutions-using-icon-short-text-format-in-a-horizontal-or-grid-layout",
+      "title": "Create a Why Choose Us / Features section highlighting competitive advantages (e.g., Expert Team, 24/7 Support, Proven Results, Innovative Solutions) using icon + short text format in a horizontal or grid layout.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-testimonials-social-proof-section-with-3-4-client-testimonials-displayed-as-quote-cards-with-name-and-role-use-a-carousel-or-static-grid-layout",
+      "title": "Create a Testimonials / Social Proof section with 3–4 client testimonials displayed as quote cards with name and role. Use a carousel or static grid layout.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-us-section-with-a-contact-form-name-email-subject-message-fields-and-a-submit-button-display-company-contact-details-phone-email-address-alongside-the-form",
+      "title": "Create a Contact Us section with a contact form (Name, Email, Subject, Message fields) and a submit button. Display company contact details (phone, email, address) alongside the form.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-footer-with-the-company-logo-name-quick-navigation-links-social-media-icon-links-and-a-copyright-notice",
+      "title": "Create a Footer with the company logo/name, quick navigation links, social media icon links, and a copyright notice.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-modern-professional-visual-theme-throughout-the-site-use-a-dark-navy-and-electric-teal-cyan-color-palette-with-clean-white-text-sharp-geometric-layout-elements-subtle-animations-on-scroll-and-modern-sans-serif-typography-the-design-should-convey-a-cutting-edge-smart-technology-company-feel",
+      "title": "Apply a modern, professional visual theme throughout the site. Use a dark navy and electric teal/cyan color palette with clean white text, sharp geometric layout elements, subtle animations on scroll, and modern sans-serif typography. The design should convey a cutting-edge smart technology company feel.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Rebuild upsmartsolutions.com website with modern/latest tech stack",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Store contact form submissions in the backend canister. Expose a `submitContactForm` update method accepting name, email, subject, and message fields, and a `getContactSubmissions` query method returning all submissions.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "UPSmart Solutions Website Rebuild",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

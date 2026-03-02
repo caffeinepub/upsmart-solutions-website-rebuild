@@ -1,0 +1,183 @@
+{
+  "kind": "build_request",
+  "title": "Rebuild UpSmart Solutions Website",
+  "projectName": "UpSmart Solutions",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a Hero section with a bold headline, subheadline, and a prominent call-to-action button (e.g., 'Get Started' or 'Contact Us'). Include a background with visual interest such as a gradient or abstract tech-themed image.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Rebuild the given website with latest"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section is visible at the top of the homepage",
+        "Contains a headline, subheadline, and at least one CTA button",
+        "Background is visually distinct and professional"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a sticky top navigation bar with the company logo/name 'UpSmart Solutions', navigation links (Home, Services, About, Contact), and a 'Get a Quote' or 'Contact Us' CTA button. Navigation should collapse into a hamburger menu on mobile.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation bar sticks to the top on scroll",
+        "Logo/brand name is visible on the left",
+        "All navigation links are present and functional (smooth scroll to sections)",
+        "Hamburger menu appears on small screens"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a Services section showcasing the company's core offerings (e.g., IT Solutions, Smart Technology, Consulting, Support). Each service should have an icon, title, and brief description displayed in a responsive card grid.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 4 service cards are displayed",
+        "Each card has an icon, title, and description",
+        "Cards display in a responsive 2- or 3-column grid on desktop and single column on mobile"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an About Us section with a brief company description, mission statement, and a list of key values or differentiators. Include a supporting illustration or image alongside the text.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section contains company description and mission statement",
+        "Key values or differentiators are listed",
+        "Layout is two-column (text + image) on desktop and stacked on mobile"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create a Why Choose Us / Features section highlighting competitive advantages (e.g., Expert Team, 24/7 Support, Proven Results, Innovative Solutions) using icon + short text format in a horizontal or grid layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 4 differentiators are highlighted",
+        "Each item has an icon and short text",
+        "Section is visually distinct from the Services section"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a Testimonials / Social Proof section with 3–4 client testimonials displayed as quote cards with name and role. Use a carousel or static grid layout.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 3 testimonials are shown",
+        "Each testimonial has a quote, client name, and role/company",
+        "Section renders cleanly on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create a Contact Us section with a contact form (Name, Email, Subject, Message fields) and a submit button. Display company contact details (phone, email, address) alongside the form.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form has all required fields with basic validation",
+        "Contact details (phone, email, address) are displayed",
+        "Form submission shows a success message"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Create a Footer with the company logo/name, quick navigation links, social media icon links, and a copyright notice.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer contains company name and quick links",
+        "Social media icon links are present",
+        "Copyright notice is displayed at the bottom"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Store contact form submissions in the backend canister. Expose a `submitContactForm` update method accepting name, email, subject, and message fields, and a `getContactSubmissions` query method returning all submissions.",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form submissions are persisted in stable storage",
+        "`submitContactForm` accepts and stores all form fields",
+        "`getContactSubmissions` returns the stored submissions"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Apply a modern, professional visual theme throughout the site. Use a dark navy and electric teal/cyan color palette with clean white text, sharp geometric layout elements, subtle animations on scroll, and modern sans-serif typography. The design should convey a cutting-edge smart technology company feel.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consistent dark navy and teal/cyan color palette is applied site-wide",
+        "Typography uses a modern sans-serif font",
+        "Scroll-triggered animations or transitions are present on at least the hero and services sections",
+        "Overall aesthetic is cohesive and professional"
+      ]
+    }
+  ],
+  "constraints": [
+    "All content must be in English",
+    "No external third-party APIs or integrations beyond what the platform supports",
+    "Single-page layout with smooth scroll navigation to sections"
+  ],
+  "nonGoals": [
+    "User authentication or login functionality",
+    "E-commerce or payment processing",
+    "Blog or CMS functionality",
+    "Real-time chat or support widget",
+    "Multi-language support"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract smart technology hero background with dark navy blue tones, glowing cyan circuit lines and geometric network nodes (hero-bg.dim_1920x1080.png)",
+      "UpSmart Solutions company logo with a modern tech icon (lightning bolt or connected nodes) and wordmark in white and cyan on transparent background (logo.dim_400x120.png)",
+      "Abstract illustration of a professional tech consulting team working with digital interfaces, flat design style in navy and teal tones (about-illustration.dim_800x600.png)"
+    ],
+    "edits": []
+  }
+}

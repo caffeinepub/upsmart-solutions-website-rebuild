@@ -1,0 +1,213 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "UpSmart Solutions Website Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create Hero section with headline, subheadline, CTA button, and tech-themed background",
+      "acceptanceCriteria": [
+        "Hero section is visible at the top of the homepage",
+        "Contains a headline, subheadline, and at least one CTA button",
+        "Background is visually distinct and professional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "create",
+          "description": "Create Hero component with bold headline 'Transform Your Business with Smart Technology', subheadline describing UpSmart Solutions' value proposition, and prominent 'Get Started' CTA button. Use the generated hero background image at frontend/public/assets/generated/hero-bg.dim_1920x1080.png as the background with overlay gradient for text readability. Apply teal/cyan accent colors to the CTA button with hover animations."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Hero component at the top of the page layout, above all other sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create sticky top navigation bar with logo, navigation links, CTA button, and mobile hamburger menu",
+      "acceptanceCriteria": [
+        "Navigation bar sticks to the top on scroll",
+        "Logo/brand name is visible on the left",
+        "All navigation links are present and functional (smooth scroll to sections)",
+        "Hamburger menu appears on small screens"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create sticky Navigation component with UpSmart Solutions logo (using frontend/public/assets/generated/logo.dim_400x120.png), navigation links (Home, Services, About, Contact) that smooth scroll to corresponding section IDs, and 'Get a Quote' CTA button. Implement responsive hamburger menu for mobile using state management. Apply dark navy background with subtle transparency on scroll."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Navigation component at the very top of the application, before the Hero section. Ensure it has fixed positioning."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create Services section with responsive card grid showcasing core offerings",
+      "acceptanceCriteria": [
+        "At least 4 service cards are displayed",
+        "Each card has an icon, title, and description",
+        "Cards display in a responsive 2- or 3-column grid on desktop and single column on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Services.tsx",
+          "operation": "create",
+          "description": "Create Services section with section heading 'Our Services' and a responsive grid of at least 4 service cards (IT Solutions, Smart Technology, Consulting, Support). Each card displays an icon (using lucide-react icons), title, and brief description. Implement responsive grid (3 columns on desktop, 2 on tablet, 1 on mobile). Use card styling with dark navy background, teal accents, and subtle hover animations."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Services section after the Hero component with id='services' for navigation anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create About Us section with company description, mission statement, and supporting illustration",
+      "acceptanceCriteria": [
+        "Section contains company description and mission statement",
+        "Key values or differentiators are listed",
+        "Layout is two-column (text + image) on desktop and stacked on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/About.tsx",
+          "operation": "create",
+          "description": "Create About Us section with heading 'About UpSmart Solutions', company description, mission statement, and key values list. Implement two-column layout (text on left, illustration on right) using the generated image at frontend/public/assets/generated/about-illustration.dim_800x600.png. Stack vertically on mobile. Use consistent dark navy and teal color scheme."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the About section after Services with id='about' for navigation anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create Why Choose Us section highlighting competitive advantages with icons",
+      "acceptanceCriteria": [
+        "At least 4 differentiators are highlighted",
+        "Each item has an icon and short text",
+        "Section is visually distinct from the Services section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyChooseUs.tsx",
+          "operation": "create",
+          "description": "Create Why Choose Us section with heading and at least 4 competitive advantages (Expert Team, 24/7 Support, Proven Results, Innovative Solutions). Each item displays an icon from lucide-react and short descriptive text. Use horizontal or grid layout with visual distinction from Services section through different background treatment (e.g., darker navy or gradient). Apply consistent teal accent colors."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the WhyChooseUs section after About section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Create Testimonials section with client quote cards",
+      "acceptanceCriteria": [
+        "At least 3 testimonials are shown",
+        "Each testimonial has a quote, client name, and role/company",
+        "Section renders cleanly on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Testimonials.tsx",
+          "operation": "create",
+          "description": "Create Testimonials section with heading 'What Our Clients Say' and 3-4 testimonial cards in a grid layout. Each card displays a quote, client name, and role/company. Use card styling consistent with the site theme (dark navy background, teal accents). Implement responsive grid (2-3 columns on desktop, 1 on mobile)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Testimonials section after WhyChooseUs section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create Contact Us section with form and company contact details",
+      "acceptanceCriteria": [
+        "Contact form has all required fields with basic validation",
+        "Contact details (phone, email, address) are displayed",
+        "Form submission shows a success message"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact Us section with heading, contact form (Name, Email, Subject, Message fields with validation), and submit button. Display company contact details (phone, email, address) alongside the form. Implement form submission that calls backend.submitContactForm() and displays success message on completion. Use two-column layout (form + contact info) on desktop, stacked on mobile. Apply consistent styling with teal accent on form elements."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Contact section after Testimonials with id='contact' for navigation anchor."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Create Footer with logo, quick links, social media icons, and copyright",
+      "acceptanceCriteria": [
+        "Footer contains company name and quick links",
+        "Social media icon links are present",
+        "Copyright notice is displayed at the bottom"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create Footer component with UpSmart Solutions logo/name, quick navigation links (Home, Services, About, Contact), social media icon links (LinkedIn, Twitter, Facebook using lucide-react icons), and copyright notice. Use dark navy background with teal accents. Implement responsive layout (multi-column on desktop, stacked on mobile)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render the Footer component at the bottom of the page after all other sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Apply modern professional visual theme with dark navy and electric teal color palette, animations, and typography",
+      "acceptanceCriteria": [
+        "Consistent dark navy and teal/cyan color palette is applied site-wide",
+        "Typography uses a modern sans-serif font",
+        "Scroll-triggered animations or transitions are present on at least the hero and services sections",
+        "Overall aesthetic is cohesive and professional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom color palette (dark navy as primary, electric teal/cyan as accent, white for text). Add modern sans-serif font family (e.g., Inter or similar). Configure animation utilities for scroll-triggered effects."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global styles including dark navy body background, white text color, modern sans-serif typography settings, and smooth scroll behavior. Import the modern sans-serif font from Google Fonts or similar. Add base styles for consistent spacing and layout."
+        },
+        {
+          "path": "frontend/src/hooks/useScrollAnimation.ts",
+          "operation": "create",
+          "description": "Create custom hook for scroll-triggered animations using Intersection Observer API. Export hook that returns ref and animation state for fade-in, slide-up, or other entrance animations on scroll."
+        },
+        {
+          "path": "frontend/src/components/Hero.tsx",
+          "operation": "modify",
+          "description": "Integrate useScrollAnimation hook to apply entrance animations to Hero content elements."
+        },
+        {
+          "path": "frontend/src/components/Services.tsx",
+          "operation": "modify",
+          "description": "Integrate useScrollAnimation hook to apply staggered entrance animations to service cards on scroll."
+        }
+      ]
+    }
+  ]
+}
