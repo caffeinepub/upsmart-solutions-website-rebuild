@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react';
-import { ArrowRight, ChevronDown, Cpu, Globe, Shield } from 'lucide-react';
+import { ArrowRight, Download, MapPin, ShieldCheck } from 'lucide-react';
+import { SiLinkedin, SiGithub } from 'react-icons/si';
+
+const LINKEDIN_URL = 'https://www.linkedin.com/in/sajin-joseph-9471a9254/?skipRedirect=true';
 
 const stats = [
-  { value: '8+', label: 'Years Experience' },
-  { value: '147', label: 'Projects Delivered' },
-  { value: '79', label: 'Global Clients' },
-  { value: '99%', label: 'Client Satisfaction' },
+  { value: '2+', label: 'Years Experience' },
+  { value: '15+', label: 'Projects Done' },
+  { value: '8+', label: 'Certifications' },
+  { value: '100%', label: 'Dedication' },
 ];
 
 export default function Hero() {
@@ -24,136 +27,175 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex flex-col justify-center overflow-hidden"
+      className="relative min-h-screen flex items-center bg-white overflow-hidden pt-16"
     >
-      {/* Background Image */}
-      <div className="absolute inset-0">
-        <img
-          src="/assets/generated/hero-bg.dim_1920x1080.png"
-          alt=""
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-gradient-to-br from-navy-950/95 via-navy-900/85 to-navy-950/90" />
-        <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-transparent to-transparent" />
+      {/* Subtle background decoration */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-0 right-0 w-1/2 h-full bg-blue-50/60" />
+        <div className="absolute top-20 right-20 w-72 h-72 bg-blue-100/40 rounded-full blur-3xl" />
+        <div className="absolute bottom-20 left-10 w-48 h-48 bg-blue-50/60 rounded-full blur-2xl" />
       </div>
 
-      {/* Animated grid overlay */}
-      <div className="absolute inset-0 opacity-10" style={{
-        backgroundImage: `linear-gradient(rgba(20,184,166,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(20,184,166,0.3) 1px, transparent 1px)`,
-        backgroundSize: '60px 60px',
-      }} />
+      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full">
+        <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
+          {/* Text Content */}
+          <div className="flex-1 max-w-2xl text-center lg:text-left">
+            {/* Badge */}
+            <div
+              className={`inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-sm font-medium mb-6 transition-all duration-700 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
+              }`}
+            >
+              <ShieldCheck className="w-3.5 h-3.5" />
+              Security Engineer & IT Professional
+            </div>
 
-      {/* Floating accent orbs */}
-      <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl animate-pulse" />
-      <div className="absolute bottom-1/3 left-1/4 w-64 h-64 bg-cyan-500/8 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
+            {/* Greeting */}
+            <p
+              className={`text-gray-500 text-lg font-medium mb-2 transition-all duration-700 delay-75 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
+              }`}
+            >
+              Hello, I'm
+            </p>
 
-      {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">
-        <div className="max-w-4xl">
-          {/* Badge */}
-          <div
-            className={`inline-flex items-center gap-2 px-4 py-2 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-400 text-sm font-medium mb-8 transition-all duration-700 ${
-              loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
-            }`}
-          >
-            <Cpu className="w-4 h-4" />
-            Innovating Tomorrow's Technology Today
+            {/* Name */}
+            <h1
+              className={`text-5xl sm:text-6xl lg:text-7xl font-extrabold leading-tight tracking-tight mb-4 transition-all duration-700 delay-100 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
+              }`}
+            >
+              <span className="text-gray-900">Sajin</span>{' '}
+              <span className="text-blue-600">Joseph</span>
+            </h1>
+
+            {/* Role */}
+            <h2
+              className={`text-xl sm:text-2xl font-semibold text-gray-600 mb-5 transition-all duration-700 delay-150 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
+              }`}
+            >
+              Security Engineer | Cybersecurity Specialist
+            </h2>
+
+            {/* Description */}
+            <p
+              className={`text-gray-500 text-base leading-relaxed mb-6 max-w-xl mx-auto lg:mx-0 transition-all duration-700 delay-200 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
+              }`}
+            >
+              A dedicated Security Engineer with hands-on expertise in vulnerability assessment,
+              penetration testing, SOC operations, and cloud security. Committed to protecting
+              digital assets and building resilient security postures for organizations.
+            </p>
+
+            {/* Location */}
+            <div
+              className={`flex items-center justify-center lg:justify-start gap-2 text-gray-500 text-sm mb-8 transition-all duration-700 delay-250 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
+              }`}
+            >
+              <MapPin className="w-4 h-4 text-blue-500" />
+              Kerala, India
+            </div>
+
+            {/* CTA Buttons */}
+            <div
+              className={`flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-8 transition-all duration-700 delay-300 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
+              }`}
+            >
+              <a
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-all duration-200 shadow-md hover:shadow-lg hover:-translate-y-0.5 text-sm"
+              >
+                Hire Me
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              </a>
+              <button
+                onClick={() => handleScroll('projects')}
+                className="inline-flex items-center justify-center gap-2 px-7 py-3.5 border-2 border-blue-600 text-blue-600 font-semibold rounded-lg hover:bg-blue-50 transition-all duration-200 text-sm"
+              >
+                <Download className="w-4 h-4" />
+                View My Work
+              </button>
+            </div>
+
+            {/* Social Links */}
+            <div
+              className={`flex items-center justify-center lg:justify-start gap-4 transition-all duration-700 delay-350 ${
+                loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
+              }`}
+            >
+              <a
+                href="https://www.linkedin.com/in/sajin-joseph-9471a9254"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-blue-600 hover:text-white transition-all duration-200"
+                aria-label="LinkedIn"
+              >
+                <SiLinkedin className="w-4 h-4" />
+              </a>
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 rounded-full bg-gray-100 flex items-center justify-center text-gray-600 hover:bg-gray-800 hover:text-white transition-all duration-200"
+                aria-label="GitHub"
+              >
+                <SiGithub className="w-4 h-4" />
+              </a>
+            </div>
           </div>
 
-          {/* Headline */}
-          <h1
-            className={`text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-tight tracking-tight mb-6 transition-all duration-700 delay-100 ${
-              loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-            }`}
-          >
-            <span className="text-white">Empowering</span>
-            <br />
-            <span className="bg-gradient-to-r from-teal-400 via-cyan-400 to-teal-300 bg-clip-text text-transparent">
-              Digital Transformation
-            </span>
-            <br />
-            <span className="text-white">For Your Business</span>
-          </h1>
-
-          {/* Subheadline */}
-          <p
-            className={`text-lg sm:text-xl text-slate-300 max-w-2xl leading-relaxed mb-10 transition-all duration-700 delay-200 ${
-              loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-            }`}
-          >
-            UpSmart Solutions delivers cutting-edge IT services — from product engineering and
-            big data analytics to cybersecurity and AI/ML — tailored to drive growth and
-            innovation for businesses worldwide.
-          </p>
-
-          {/* CTA Buttons */}
+          {/* Profile Image */}
           <div
-            className={`flex flex-col sm:flex-row gap-4 mb-16 transition-all duration-700 delay-300 ${
-              loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
+            className={`flex-shrink-0 transition-all duration-700 delay-400 ${
+              loaded ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
             }`}
           >
-            <button
-              onClick={() => handleScroll('contact')}
-              className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-gradient-to-r from-teal-500 to-cyan-500 text-navy-950 font-bold rounded-xl hover:from-teal-400 hover:to-cyan-400 transition-all duration-200 shadow-xl shadow-teal-500/30 hover:shadow-teal-500/50 hover:-translate-y-1 text-base"
-            >
-              Get Started Today
-              <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </button>
-            <button
-              onClick={() => handleScroll('services')}
-              className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-teal-500/40 text-teal-400 font-semibold rounded-xl hover:bg-teal-500/10 hover:border-teal-400 transition-all duration-200 text-base"
-            >
-              Explore Services
-            </button>
-          </div>
-
-          {/* Trust badges */}
-          <div
-            className={`flex flex-wrap gap-6 mb-16 transition-all duration-700 delay-400 ${
-              loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-6'
-            }`}
-          >
-            {[
-              { icon: Shield, text: 'Enterprise Security' },
-              { icon: Globe, text: 'Global Delivery' },
-              { icon: Cpu, text: 'AI-Powered Solutions' },
-            ].map(({ icon: Icon, text }) => (
-              <div key={text} className="flex items-center gap-2 text-slate-400 text-sm">
-                <Icon className="w-4 h-4 text-teal-400" />
-                {text}
+            <div className="relative">
+              {/* Decorative ring */}
+              <div className="absolute -inset-3 rounded-full border-2 border-blue-200 border-dashed animate-[spin_20s_linear_infinite]" />
+              <div className="absolute -inset-6 rounded-full border border-blue-100" />
+              {/* Profile image */}
+              <div className="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-4 border-white shadow-xl shadow-blue-100">
+                <img
+                  src="/assets/generated/profile-photo.dim_500x500.png"
+                  alt="Sajin Joseph"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
-            ))}
+              {/* Available badge */}
+              <div className="absolute bottom-4 -right-2 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-gray-200 shadow-md text-xs font-semibold text-gray-700">
+                <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
+                Available for Work
+              </div>
+            </div>
           </div>
         </div>
 
         {/* Stats */}
         <div
-          className={`grid grid-cols-2 md:grid-cols-4 gap-6 transition-all duration-700 delay-500 ${
+          className={`grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 transition-all duration-700 delay-500 ${
             loaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
           }`}
         >
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="text-center p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm hover:bg-white/8 hover:border-teal-500/30 transition-all duration-300"
+              className="text-center p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-blue-200 transition-all duration-300"
             >
-              <div className="text-3xl sm:text-4xl font-extrabold bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent mb-1">
+              <div className="text-3xl sm:text-4xl font-extrabold text-blue-600 mb-1">
                 {stat.value}
               </div>
-              <div className="text-sm text-slate-400 font-medium">{stat.label}</div>
+              <div className="text-sm text-gray-500 font-medium">{stat.label}</div>
             </div>
           ))}
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <button
-        onClick={() => handleScroll('services')}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 text-slate-500 hover:text-teal-400 transition-colors animate-bounce"
-        aria-label="Scroll down"
-      >
-        <ChevronDown className="w-6 h-6" />
-      </button>
     </section>
   );
 }

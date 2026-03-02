@@ -2,10 +2,9 @@
   "kind": "feature_evidence_report",
   "features": [
     {
-      "featureId": "feature-create-a-hero-section-with-a-bold-headline-subheadline-and-a-prominent-call-to-action-button-e-g-get-started-or-contact-us-include-a-background-with-visual-interest-such-as-a-gradient-or-abstract-tech-themed-image",
-      "featureTitle": "Create a Hero section with a bold headline, subheadline, and a prominent call-to-action button (e.g., 'Get Started' or 'Contact Us'). Include a background with visual interest such as a gradient or abstract tech-themed image.",
+      "featureId": "feature-update-the-hero-section-content-to-reflect-sajin-joseph-s-actual-professional-identity-from-his-resume-and-cover-letter-replace-the-current-placeholder-headline-tagline-role-description-stats-years-of-experience-projects-completed-certifications-and-location-with-accurate-details-drawn-from-his-resume-ensure-the-name-sajin-joseph-remains-as-the-main-headline-and-update-the-subtitle-role-description-to-match-his-actual-job-title-and-specialisation",
+      "featureTitle": "Update the Hero section content to reflect Sajin Joseph's actual professional identity from his resume and cover letter. Replace the current placeholder headline, tagline, role description, stats (years of experience, projects completed, certifications), and location with accurate details drawn from his resume. Ensure the name 'Sajin Joseph' remains as the main headline, and update the subtitle/role description to match his actual job title and specialisation.",
       "files": [
-        "frontend/src/App.tsx",
         "frontend/src/components/Hero.tsx"
       ],
       "components": [
@@ -17,55 +16,14 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-1"
+        "REQ-33"
       ],
       "confidence": "high"
     },
     {
-      "featureId": "feature-create-a-sticky-top-navigation-bar-with-the-company-logo-name-upsmart-solutions-navigation-links-home-services-about-contact-and-a-get-a-quote-or-contact-us-cta-button-navigation-should-collapse-into-a-hamburger-menu-on-mobile",
-      "featureTitle": "Create a sticky top navigation bar with the company logo/name 'UpSmart Solutions', navigation links (Home, Services, About, Contact), and a 'Get a Quote' or 'Contact Us' CTA button. Navigation should collapse into a hamburger menu on mobile.",
+      "featureId": "feature-update-the-about-me-section-with-sajin-joseph-s-real-professional-bio-paragraph-career-philosophy-mission-statement-and-key-traits-or-values-as-described-in-his-resume-and-cover-letter-replace-any-placeholder-text-with-accurate-biographical-content-update-the-stat-badges-years-of-experience-projects-certifications-with-real-figures",
+      "featureTitle": "Update the About Me section with Sajin Joseph's real professional bio paragraph, career philosophy/mission statement, and key traits or values as described in his resume and cover letter. Replace any placeholder text with accurate biographical content. Update the stat badges (years of experience, projects, certifications) with real figures.",
       "files": [
-        "frontend/src/App.tsx",
-        "frontend/src/components/Navigation.tsx"
-      ],
-      "components": [
-        "blob-storage@4.0.0",
-        "core-infrastructure@1.0.2",
-        "shadcn-ui@1.0.0",
-        "build-template-react@1.0.0",
-        "initial-app@1.0.0",
-        "github-export-icp-cli@1.0.0"
-      ],
-      "testIds": [
-        "REQ-2"
-      ],
-      "confidence": "high"
-    },
-    {
-      "featureId": "feature-create-a-services-section-showcasing-the-company-s-core-offerings-e-g-it-solutions-smart-technology-consulting-support-each-service-should-have-an-icon-title-and-brief-description-displayed-in-a-responsive-card-grid",
-      "featureTitle": "Create a Services section showcasing the company's core offerings (e.g., IT Solutions, Smart Technology, Consulting, Support). Each service should have an icon, title, and brief description displayed in a responsive card grid.",
-      "files": [
-        "frontend/src/App.tsx",
-        "frontend/src/components/Services.tsx"
-      ],
-      "components": [
-        "blob-storage@4.0.0",
-        "core-infrastructure@1.0.2",
-        "shadcn-ui@1.0.0",
-        "build-template-react@1.0.0",
-        "initial-app@1.0.0",
-        "github-export-icp-cli@1.0.0"
-      ],
-      "testIds": [
-        "REQ-3"
-      ],
-      "confidence": "high"
-    },
-    {
-      "featureId": "feature-create-an-about-us-section-with-a-brief-company-description-mission-statement-and-a-list-of-key-values-or-differentiators-include-a-supporting-illustration-or-image-alongside-the-text",
-      "featureTitle": "Create an About Us section with a brief company description, mission statement, and a list of key values or differentiators. Include a supporting illustration or image alongside the text.",
-      "files": [
-        "frontend/src/App.tsx",
         "frontend/src/components/About.tsx"
       ],
       "components": [
@@ -77,16 +35,15 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-4"
+        "REQ-34"
       ],
       "confidence": "high"
     },
     {
-      "featureId": "feature-create-a-why-choose-us-features-section-highlighting-competitive-advantages-e-g-expert-team-24-7-support-proven-results-innovative-solutions-using-icon-short-text-format-in-a-horizontal-or-grid-layout",
-      "featureTitle": "Create a Why Choose Us / Features section highlighting competitive advantages (e.g., Expert Team, 24/7 Support, Proven Results, Innovative Solutions) using icon + short text format in a horizontal or grid layout.",
+      "featureId": "feature-update-the-skills-expertise-section-with-sajin-joseph-s-actual-technical-and-professional-skills-listed-in-his-resume-replace-placeholder-skill-names-and-descriptions-with-real-skills-accurate-competency-descriptions-and-appropriate-icons-where-applicable-retain-the-existing-card-grid-layout",
+      "featureTitle": "Update the Skills & Expertise section with Sajin Joseph's actual technical and professional skills listed in his resume. Replace placeholder skill names and descriptions with real skills, accurate competency descriptions, and appropriate icons where applicable. Retain the existing card grid layout.",
       "files": [
-        "frontend/src/App.tsx",
-        "frontend/src/components/WhyChooseUs.tsx"
+        "frontend/src/components/Skills.tsx"
       ],
       "components": [
         "blob-storage@4.0.0",
@@ -97,16 +54,15 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-5"
+        "REQ-35"
       ],
       "confidence": "high"
     },
     {
-      "featureId": "feature-create-a-testimonials-social-proof-section-with-3-4-client-testimonials-displayed-as-quote-cards-with-name-and-role-use-a-carousel-or-static-grid-layout",
-      "featureTitle": "Create a Testimonials / Social Proof section with 3–4 client testimonials displayed as quote cards with name and role. Use a carousel or static grid layout.",
+      "featureId": "feature-update-the-work-experience-career-timeline-section-with-sajin-joseph-s-actual-employment-history-from-his-resume-replace-placeholder-job-titles-company-names-durations-and-responsibilities-achievements-with-real-data-include-all-relevant-roles-in-chronological-order-with-accurate-dates-and-key-achievements-per-role",
+      "featureTitle": "Update the Work Experience / Career Timeline section with Sajin Joseph's actual employment history from his resume. Replace placeholder job titles, company names, durations, and responsibilities/achievements with real data. Include all relevant roles in chronological order, with accurate dates and key achievements per role.",
       "files": [
-        "frontend/src/App.tsx",
-        "frontend/src/components/Testimonials.tsx"
+        "frontend/src/components/Experience.tsx"
       ],
       "components": [
         "blob-storage@4.0.0",
@@ -117,15 +73,33 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-6"
+        "REQ-36"
       ],
       "confidence": "high"
     },
     {
-      "featureId": "feature-create-a-contact-us-section-with-a-contact-form-name-email-subject-message-fields-and-a-submit-button-display-company-contact-details-phone-email-address-alongside-the-form",
-      "featureTitle": "Create a Contact Us section with a contact form (Name, Email, Subject, Message fields) and a submit button. Display company contact details (phone, email, address) alongside the form.",
+      "featureId": "feature-update-the-projects-portfolio-section-with-sajin-joseph-s-real-projects-or-accomplishments-from-his-resume-replace-placeholder-project-titles-descriptions-technology-tags-and-outcome-highlights-with-accurate-details-retain-the-existing-card-grid-layout",
+      "featureTitle": "Update the Projects / Portfolio section with Sajin Joseph's real projects or accomplishments from his resume. Replace placeholder project titles, descriptions, technology tags, and outcome highlights with accurate details. Retain the existing card grid layout.",
       "files": [
-        "frontend/src/App.tsx",
+        "frontend/src/components/Projects.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-37"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-update-the-contact-section-s-contact-details-panel-with-sajin-joseph-s-real-professional-email-address-from-his-resume-or-cover-letter-retain-the-existing-linkedin-url-https-www-linkedin-com-in-sajin-joseph-9471a9254-and-location-india-keep-the-contact-form-and-backend-submission-functionality-intact",
+      "featureTitle": "Update the Contact section's contact details panel with Sajin Joseph's real professional email address from his resume or cover letter. Retain the existing LinkedIn URL (https://www.linkedin.com/in/sajin-joseph-9471a9254) and location (India). Keep the contact form and backend submission functionality intact.",
+      "files": [
         "frontend/src/components/Contact.tsx"
       ],
       "components": [
@@ -137,15 +111,14 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-7"
+        "REQ-38"
       ],
       "confidence": "high"
     },
     {
-      "featureId": "feature-create-a-footer-with-the-company-logo-name-quick-navigation-links-social-media-icon-links-and-a-copyright-notice",
-      "featureTitle": "Create a Footer with the company logo/name, quick navigation links, social media icon links, and a copyright notice.",
+      "featureId": "feature-update-the-footer-s-contact-details-and-any-descriptive-tagline-or-bio-snippet-to-match-sajin-joseph-s-real-information-from-the-resume-ensure-the-copyright-notice-remains-2024-sajin-joseph-all-rights-reserved-and-all-quick-links-and-social-icons-remain-intact",
+      "featureTitle": "Update the Footer's contact details and any descriptive tagline or bio snippet to match Sajin Joseph's real information from the resume. Ensure the copyright notice remains '© 2024 Sajin Joseph. All rights reserved.' and all quick links and social icons remain intact.",
       "files": [
-        "frontend/src/App.tsx",
         "frontend/src/components/Footer.tsx"
       ],
       "components": [
@@ -157,30 +130,7 @@
         "github-export-icp-cli@1.0.0"
       ],
       "testIds": [
-        "REQ-8"
-      ],
-      "confidence": "high"
-    },
-    {
-      "featureId": "feature-apply-a-modern-professional-visual-theme-throughout-the-site-use-a-dark-navy-and-electric-teal-cyan-color-palette-with-clean-white-text-sharp-geometric-layout-elements-subtle-animations-on-scroll-and-modern-sans-serif-typography-the-design-should-convey-a-cutting-edge-smart-technology-company-feel",
-      "featureTitle": "Apply a modern, professional visual theme throughout the site. Use a dark navy and electric teal/cyan color palette with clean white text, sharp geometric layout elements, subtle animations on scroll, and modern sans-serif typography. The design should convey a cutting-edge smart technology company feel.",
-      "files": [
-        "frontend/src/components/Hero.tsx",
-        "frontend/src/components/Services.tsx",
-        "frontend/src/hooks/useScrollAnimation.ts",
-        "frontend/src/index.css",
-        "frontend/tailwind.config.js"
-      ],
-      "components": [
-        "blob-storage@4.0.0",
-        "core-infrastructure@1.0.2",
-        "shadcn-ui@1.0.0",
-        "build-template-react@1.0.0",
-        "initial-app@1.0.0",
-        "github-export-icp-cli@1.0.0"
-      ],
-      "testIds": [
-        "REQ-10"
+        "REQ-39"
       ],
       "confidence": "high"
     }

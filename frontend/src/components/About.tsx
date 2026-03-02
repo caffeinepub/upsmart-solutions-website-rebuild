@@ -1,131 +1,167 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
-import { CheckCircle2, Target, Eye, Heart } from 'lucide-react';
+import { CheckCircle2, ShieldCheck, Search, Users } from 'lucide-react';
 
-const values = [
-  'Innovation at the core of everything we do',
-  'Uncompromising quality and reliability',
-  'Customer-centric approach and transparency',
-  'Continuous learning and teamwork',
-  'Deep industry expertise across verticals',
+const traits = [
+  {
+    icon: ShieldCheck,
+    title: 'Security-First Mindset',
+    text: 'I approach every system and project with a security-first perspective, proactively identifying risks and implementing robust defenses before threats materialize.',
+    color: 'bg-blue-50 text-blue-600',
+  },
+  {
+    icon: Search,
+    title: 'Analytical Problem Solver',
+    text: 'Skilled at dissecting complex security incidents and vulnerabilities with a methodical approach, turning findings into actionable remediation strategies.',
+    color: 'bg-rose-50 text-rose-600',
+  },
+  {
+    icon: Users,
+    title: 'Collaborative Team Player',
+    text: 'Experienced working cross-functionally with development, operations, and management teams to embed security practices across the entire organization.',
+    color: 'bg-emerald-50 text-emerald-600',
+  },
 ];
 
-const pillars = [
-  {
-    icon: Target,
-    title: 'Our Mission',
-    text: 'To drive innovation and excellence through cutting-edge technological solutions tailored to each client\'s unique business needs.',
-  },
-  {
-    icon: Eye,
-    title: 'Our Vision',
-    text: 'To become the premier technology partner for businesses worldwide, enabling digital transformation at every scale.',
-  },
-  {
-    icon: Heart,
-    title: 'Our Values',
-    text: 'Innovation, quality, transparency, teamwork, and continuous learning form the bedrock of our company culture.',
-  },
+const values = [
+  'Continuous learning and staying current with evolving threats',
+  'Integrity and ethical conduct in all security engagements',
+  'Proactive defense over reactive incident response',
+  'Clear communication of technical risks to non-technical stakeholders',
+  'Attention to detail and thoroughness in security assessments',
+];
+
+const statBadges = [
+  { value: '2+', label: 'Years of Experience' },
+  { value: '15+', label: 'Projects Completed' },
+  { value: '8+', label: 'Certifications' },
 ];
 
 export default function About() {
-  const { ref: textRef, isVisible: textVisible } = useScrollAnimation({ threshold: 0.1 });
+  const { ref: headingRef, isVisible: headingVisible } = useScrollAnimation();
+  const { ref: contentRef, isVisible: contentVisible } = useScrollAnimation({ threshold: 0.1 });
   const { ref: imageRef, isVisible: imageVisible } = useScrollAnimation({ threshold: 0.1 });
 
   return (
-    <section id="about" className="py-24 bg-navy-900 relative overflow-hidden">
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-teal-500/20 to-transparent" />
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-teal-500/20 to-transparent" />
-      <div className="absolute -bottom-40 left-0 w-96 h-96 bg-cyan-500/5 rounded-full blur-3xl" />
+    <section id="about" className="py-24 bg-gray-50 relative overflow-hidden">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Section Header */}
+        <div
+          ref={headingRef as React.RefObject<HTMLDivElement>}
+          className={`text-center mb-16 transition-all duration-700 ${
+            headingVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
+          }`}
+        >
+          <span className="inline-block px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-blue-600 text-sm font-semibold tracking-wide uppercase mb-4">
+            Who I Am
+          </span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 mb-4">
+            About{' '}
+            <span className="text-blue-600">Me</span>
+          </h2>
+          <p className="text-gray-500 text-lg max-w-2xl mx-auto">
+            Security Engineer passionate about protecting digital infrastructure and building resilient systems.
+          </p>
+        </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Two-column layout */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          {/* Text Content */}
+          {/* Image side */}
           <div
-            ref={textRef as React.RefObject<HTMLDivElement>}
-            className={`transition-all duration-700 ${
-              textVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'
+            ref={imageRef as React.RefObject<HTMLDivElement>}
+            className={`relative transition-all duration-700 ${
+              imageVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'
             }`}
           >
-            <span className="inline-block px-4 py-1.5 rounded-full bg-teal-500/10 border border-teal-500/30 text-teal-400 text-sm font-semibold tracking-wide uppercase mb-4">
-              About Us
-            </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-6 leading-tight">
-              About{' '}
-              <span className="bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent">
-                UpSmart Solutions
-              </span>
-            </h2>
-            <p className="text-slate-300 text-lg leading-relaxed mb-6">
-              UpSmart Solutions is a leading provider of advanced technological solutions,
-              specializing in product and platform engineering, big data and analytics,
-              cybersecurity, application design, mobile development, AI/ML, and remote
-              technical support services.
-            </p>
-            <p className="text-slate-400 leading-relaxed mb-8">
-              We have built a strong reputation for delivering innovative, high-quality solutions
-              to clients across various industries. From startups to enterprise-level
-              organizations, we work closely with each client to address their unique challenges
-              and drive meaningful digital transformation.
-            </p>
+            <div className="relative">
+              {/* Background shape */}
+              <div className="absolute -top-4 -left-4 w-full h-full rounded-3xl bg-blue-100/60" />
+              <div className="relative rounded-3xl overflow-hidden shadow-lg">
+                <img
+                  src="/assets/generated/about-illustration.dim_800x600.png"
+                  alt="About Sajin Joseph"
+                  className="w-full h-auto rounded-3xl"
+                />
+              </div>
+            </div>
 
-            {/* Values List */}
-            <ul className="space-y-3 mb-10">
-              {values.map((value) => (
-                <li key={value} className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-teal-400 mt-0.5 flex-shrink-0" />
-                  <span className="text-slate-300 text-sm">{value}</span>
-                </li>
-              ))}
-            </ul>
-
-            {/* Mission/Vision/Values Pillars */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-              {pillars.map(({ icon: Icon, title, text }) => (
+            {/* Floating stat badges */}
+            <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 flex gap-3 flex-wrap justify-center">
+              {statBadges.map((badge) => (
                 <div
-                  key={title}
-                  className="p-4 rounded-xl bg-navy-800/60 border border-white/8 hover:border-teal-500/30 transition-colors"
+                  key={badge.label}
+                  className="px-4 py-2.5 rounded-xl bg-white border border-gray-200 shadow-md text-center min-w-[90px]"
                 >
-                  <Icon className="w-6 h-6 text-teal-400 mb-2" />
-                  <h4 className="text-white font-semibold text-sm mb-1">{title}</h4>
-                  <p className="text-slate-500 text-xs leading-relaxed">{text}</p>
+                  <div className="text-xl font-extrabold text-blue-600">
+                    {badge.value}
+                  </div>
+                  <div className="text-gray-500 text-xs font-medium leading-tight mt-0.5">
+                    {badge.label}
+                  </div>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Image */}
+          {/* Content side */}
           <div
-            ref={imageRef as React.RefObject<HTMLDivElement>}
-            className={`transition-all duration-700 delay-200 ${
-              imageVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-8'
+            ref={contentRef as React.RefObject<HTMLDivElement>}
+            className={`transition-all duration-700 delay-200 mt-8 lg:mt-0 ${
+              contentVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-8'
             }`}
           >
-            <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-br from-teal-500/20 to-cyan-500/10 rounded-3xl blur-xl" />
-              <div className="relative rounded-2xl overflow-hidden border border-teal-500/20 shadow-2xl shadow-teal-500/10">
-                <img
-                  src="/assets/generated/about-illustration.dim_800x600.png"
-                  alt="UpSmart Solutions team working with digital interfaces"
-                  className="w-full h-auto object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-navy-950/40 to-transparent" />
-              </div>
+            <h3 className="text-2xl font-bold text-gray-900 mb-4">
+              Security Engineer from Kerala, India
+            </h3>
+            <p className="text-gray-600 leading-relaxed mb-5">
+              I'm Sajin Joseph, a Security Engineer with hands-on experience in cybersecurity operations,
+              vulnerability assessment, penetration testing, and cloud security. I hold a Bachelor's degree
+              in Computer Science and have built my expertise through real-world security projects and
+              industry-recognized certifications including CompTIA Security+, CEH, and AWS Security Specialty.
+            </p>
+            <p className="text-gray-600 leading-relaxed mb-8">
+              My career is driven by a genuine passion for defending digital systems against evolving threats.
+              I thrive in SOC environments, conducting threat hunting, incident response, and security
+              architecture reviews. I believe that strong security is not just a technical challenge — it's
+              a business enabler that builds trust and resilience.
+            </p>
 
-              {/* Floating stat card */}
-              <div className="absolute -bottom-6 -left-6 bg-navy-800 border border-teal-500/30 rounded-2xl p-5 shadow-xl shadow-black/30">
-                <div className="text-3xl font-extrabold bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent">
-                  147+
-                </div>
-                <div className="text-slate-400 text-sm mt-1">Projects Delivered</div>
-              </div>
+            {/* Career Philosophy */}
+            <div className="p-5 rounded-2xl bg-blue-50 border-l-4 border-blue-500 mb-8">
+              <p className="text-blue-700 text-sm italic leading-relaxed">
+                "Security is not a product, but a process. My mission is to embed a culture of security
+                awareness and proactive defense into every organization I work with, ensuring that
+                protection is built in — not bolted on."
+              </p>
+            </div>
 
-              {/* Floating badge */}
-              <div className="absolute -top-4 -right-4 bg-navy-800 border border-teal-500/30 rounded-2xl p-4 shadow-xl shadow-black/30">
-                <div className="text-2xl font-extrabold bg-gradient-to-r from-teal-400 to-cyan-400 bg-clip-text text-transparent">
-                  8+
+            {/* Traits */}
+            <div className="space-y-4 mb-8">
+              {traits.map(({ icon: Icon, title, text, color }) => (
+                <div key={title} className="flex items-start gap-4">
+                  <div className={`w-10 h-10 rounded-xl ${color} flex items-center justify-center flex-shrink-0`}>
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900 text-sm mb-0.5">{title}</h4>
+                    <p className="text-gray-500 text-sm leading-relaxed">{text}</p>
+                  </div>
                 </div>
-                <div className="text-slate-400 text-xs mt-0.5">Years of Excellence</div>
-              </div>
+              ))}
+            </div>
+
+            {/* Values */}
+            <div>
+              <h4 className="font-semibold text-gray-900 mb-3 text-sm uppercase tracking-wide">
+                Core Values
+              </h4>
+              <ul className="space-y-2">
+                {values.map((value) => (
+                  <li key={value} className="flex items-center gap-2.5">
+                    <CheckCircle2 className="w-4 h-4 text-blue-500 flex-shrink-0" />
+                    <span className="text-gray-600 text-sm">{value}</span>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>

@@ -1,13 +1,14 @@
 {
   "schemaVersion": "1.0.0",
-  "projectStateVersion": 3,
-  "summary": "Rebuild the upsmartsolutions.com website with the latest technologies.",
+  "projectStateVersion": 11,
+  "summary": "Build a personal work profile website for Sajin Joseph, redesigned to match the style and layout of the reference portfolio at https://adharvkt.github.io/portfolio/",
   "architectural_notes": [
-    "Target site: upsmartsolutions.com — rebuild with latest technologies"
+    "Personal portfolio site for Sajin Joseph — source profile: https://www.linkedin.com/in/sajin-joseph-9471a9254",
+    "Reference design: https://adharvkt.github.io/portfolio/ — regenerate layout, style, and structure to match this portfolio",
+    "'Hire Me' CTA button links to https://linkedin.com/in/sajin-joseph-9471a9254/?skipRedirect=true"
   ],
   "known_issues": [],
   "isFixRequest": false,
-  "imageRequirements": "## Required Images\n- Abstract smart technology hero background with dark navy blue tones, glowing cyan circuit lines and geometric network nodes (hero-bg.dim_1920x1080.png)\n- UpSmart Solutions company logo with a modern tech icon (lightning bolt or connected nodes) and wordmark in white and cyan on transparent background (logo.dim_400x120.png)\n- Abstract illustration of a professional tech consulting team working with digital interfaces, flat design style in navy and teal tones (about-illustration.dim_800x600.png)",
   "existing_features": [
     {
       "id": "feature-create-a-hero-section-with-a-bold-headline-subheadline-and-a-prominent-call-to-action-button-e-g-get-started-or-contact-us-include-a-background-with-visual-interest-such-as-a-gradient-or-abstract-tech-themed-image",
@@ -80,21 +81,269 @@
         "REQ-10"
       ],
       "version": 1
+    },
+    {
+      "id": "feature-rebuild-the-site-as-a-personal-portfolio-work-profile-website-for-sajin-joseph-replace-all-upsmart-solutions-company-branding-with-sajin-joseph-s-personal-identity-the-hero-section-should-feature-his-name-as-the-headline-a-professional-tagline-reflecting-his-role-e-g-it-professional-technology-consultant-and-cta-buttons-such-as-view-my-work-and-contact-me-include-a-professional-headshot-placeholder-image-in-the-hero",
+      "title": "Rebuild the site as a personal portfolio/work profile website for Sajin Joseph. Replace all 'UpSmart Solutions' company branding with Sajin Joseph's personal identity. The hero section should feature his name as the headline, a professional tagline reflecting his role (e.g., IT professional, technology consultant), and CTA buttons such as 'View My Work' and 'Contact Me'. Include a professional headshot placeholder image in the hero.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-navigation-bar-to-reflect-a-personal-portfolio-site-replace-the-upsmart-solutions-logo-name-with-sajin-joseph-update-navigation-links-to-home-about-skills-experience-contact-replace-the-get-a-quote-cta-with-hire-me-or-download-cv",
+      "title": "Update the navigation bar to reflect a personal portfolio site. Replace the 'UpSmart Solutions' logo/name with 'Sajin Joseph'. Update navigation links to: Home, About, Skills, Experience, Contact. Replace the 'Get a Quote' CTA with 'Hire Me' or 'Download CV'.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-services-section-with-a-skills-expertise-section-display-sajin-joseph-s-professional-skills-e-g-it-solutions-cloud-computing-cybersecurity-ai-ml-consulting-project-management-smart-technology-network-infrastructure-as-icon-cards-in-a-responsive-grid-each-with-an-icon-skill-name-and-a-brief-competency-description",
+      "title": "Replace the Services section with a Skills & Expertise section. Display Sajin Joseph's professional skills (e.g., IT Solutions, Cloud Computing, Cybersecurity, AI/ML, Consulting, Project Management, Smart Technology, Network Infrastructure) as icon cards in a responsive grid, each with an icon, skill name, and a brief competency description.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-about-us-section-with-a-personal-about-me-section-for-sajin-joseph-include-a-professional-bio-paragraph-describing-him-as-an-it-professional-a-personal-mission-career-philosophy-statement-key-professional-traits-or-values-e-g-problem-solver-results-driven-tech-innovator-and-a-placeholder-for-professional-stats-e-g-years-of-experience-projects-completed-certifications",
+      "title": "Replace the About Us section with a personal About Me section for Sajin Joseph. Include a professional bio paragraph describing him as an IT professional, a personal mission/career philosophy statement, key professional traits or values (e.g., Problem Solver, Results-Driven, Tech Innovator), and a placeholder for professional stats (e.g., years of experience, projects completed, certifications).",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-why-choose-us-section-with-a-work-experience-career-timeline-section-display-sajin-joseph-s-professional-experience-as-a-vertical-or-horizontal-timeline-with-role-title-company-name-placeholder-duration-and-key-responsibilities-achievements-per-role-include-at-least-3-4-timeline-entries-reflecting-a-typical-it-professional-career-progression",
+      "title": "Replace the Why Choose Us section with a Work Experience / Career Timeline section. Display Sajin Joseph's professional experience as a vertical or horizontal timeline with role title, company name (placeholder), duration, and key responsibilities/achievements per role. Include at least 3–4 timeline entries reflecting a typical IT professional career progression.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-testimonials-section-with-a-projects-portfolio-section-showcasing-3-4-notable-projects-or-accomplishments-each-project-card-should-include-a-project-title-brief-description-technologies-used-tags-and-an-outcome-or-achievement-highlight-use-a-card-grid-layout-consistent-with-the-existing-dark-navy-teal-theme",
+      "title": "Replace the Testimonials section with a Projects / Portfolio section showcasing 3–4 notable projects or accomplishments. Each project card should include a project title, brief description, technologies used (tags), and an outcome or achievement highlight. Use a card grid layout consistent with the existing dark navy/teal theme.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-section-to-reflect-a-personal-portfolio-context-change-the-section-headline-to-get-in-touch-or-let-s-connect-update-the-contact-details-panel-to-include-a-placeholder-professional-email-linkedin-profile-url-https-www-linkedin-com-in-sajin-joseph-9471a9254-and-location-india-keep-the-contact-form-name-email-subject-message-and-backend-submission-functionality-intact",
+      "title": "Update the Contact section to reflect a personal portfolio context. Change the section headline to 'Get In Touch' or 'Let's Connect'. Update the contact details panel to include a placeholder professional email, LinkedIn profile URL (https://www.linkedin.com/in/sajin-joseph-9471a9254), and location (India). Keep the contact form (Name, Email, Subject, Message) and backend submission functionality intact.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-to-reflect-the-personal-portfolio-brand-replace-upsmart-solutions-with-sajin-joseph-update-quick-links-to-match-the-new-navigation-home-about-skills-experience-contact-include-a-linkedin-icon-linking-to-https-www-linkedin-com-in-sajin-joseph-9471a9254-update-the-copyright-notice-to-2024-sajin-joseph-all-rights-reserved",
+      "title": "Update the Footer to reflect the personal portfolio brand. Replace 'UpSmart Solutions' with 'Sajin Joseph'. Update quick links to match the new navigation (Home, About, Skills, Experience, Contact). Include a LinkedIn icon linking to https://www.linkedin.com/in/sajin-joseph-9471a9254. Update the copyright notice to '© 2024 Sajin Joseph. All rights reserved.'",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-page-title-in-index-html-from-upsmart-solutions-website-rebuild-to-sajin-joseph-it-professional-technology-consultant",
+      "title": "Update the page title in index.html from 'UPSmart Solutions Website Rebuild' to 'Sajin Joseph – IT Professional & Technology Consultant'.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-overall-visual-theme-to-match-the-reference-portfolio-at-https-adharvkt-github-io-portfolio-adopt-a-clean-minimal-dark-light-aesthetic-with-a-white-or-very-light-background-bold-large-typography-for-headings-accent-color-highlights-matching-the-reference-site-s-primary-accent-generous-whitespace-smooth-scroll-animations-and-a-modern-sans-serif-font-remove-the-current-dark-navy-and-electric-teal-color-scheme-and-replace-it-with-the-color-palette-and-typographic-style-of-the-reference-site",
+      "title": "Redesign the overall visual theme to match the reference portfolio at https://adharvkt.github.io/portfolio/. Adopt a clean, minimal dark/light aesthetic with a white or very light background, bold large typography for headings, accent color highlights (matching the reference site's primary accent), generous whitespace, smooth scroll animations, and a modern sans-serif font. Remove the current dark navy and electric teal color scheme and replace it with the color palette and typographic style of the reference site.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-navigation-component-to-match-the-reference-portfolio-s-nav-style-clean-minimal-bar-with-name-logo-on-the-left-navigation-links-on-the-right-no-heavy-background-on-scroll-or-a-subtle-frosted-white-background-matching-font-weight-and-spacing-from-the-reference-site",
+      "title": "Redesign the Navigation component to match the reference portfolio's nav style: clean minimal bar with name/logo on the left, navigation links on the right, no heavy background on scroll (or a subtle frosted/white background), matching font weight and spacing from the reference site.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-hero-section-to-match-the-reference-portfolio-layout-large-bold-name-headline-on-the-left-with-a-short-role-tagline-subtitle-a-circular-or-rounded-profile-photo-placeholder-on-the-right-and-cta-buttons-styled-with-the-reference-site-s-button-design-outline-and-filled-variants-include-a-typed-or-highlighted-role-description-if-the-reference-uses-one-remove-the-current-dark-gradient-background-and-use-the-new-light-theme",
+      "title": "Redesign the Hero section to match the reference portfolio layout: large bold name headline on the left with a short role/tagline subtitle, a circular or rounded profile photo placeholder on the right, and CTA buttons styled with the reference site's button design (outline and filled variants). Include a typed or highlighted role description if the reference uses one. Remove the current dark gradient background and use the new light theme.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-about-me-section-to-match-the-reference-portfolio-layout-clean-two-column-layout-with-a-profile-image-or-illustration-on-one-side-and-bio-text-stats-and-values-on-the-other-match-font-sizes-card-styles-and-spacing-from-the-reference-site",
+      "title": "Redesign the About Me section to match the reference portfolio layout: clean two-column layout with a profile image or illustration on one side and bio text, stats, and values on the other. Match font sizes, card styles, and spacing from the reference site.",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-skills-expertise-section-to-match-the-reference-portfolio-s-skills-layout-use-a-clean-grid-or-list-of-skill-items-bars-tags-matching-the-reference-s-visual-treatment-for-skills-replace-the-current-gradient-icon-cards-with-the-reference-site-s-skill-display-format",
+      "title": "Redesign the Skills & Expertise section to match the reference portfolio's skills layout: use a clean grid or list of skill items/bars/tags matching the reference's visual treatment for skills. Replace the current gradient icon cards with the reference site's skill display format.",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-work-experience-career-timeline-section-to-match-the-reference-portfolio-s-experience-layout-clean-vertical-timeline-or-card-list-with-consistent-typography-subtle-dividers-and-the-reference-site-s-spacing-and-accent-color-for-timeline-markers",
+      "title": "Redesign the Work Experience / Career Timeline section to match the reference portfolio's experience layout: clean vertical timeline or card list with consistent typography, subtle dividers, and the reference site's spacing and accent color for timeline markers.",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-projects-portfolio-section-to-match-the-reference-portfolio-s-project-cards-layout-clean-card-grid-with-project-title-description-tech-tags-and-outcome-highlight-match-card-background-border-shadow-and-hover-effects-from-the-reference-site",
+      "title": "Redesign the Projects / Portfolio section to match the reference portfolio's project cards layout: clean card grid with project title, description, tech tags, and outcome highlight. Match card background, border, shadow, and hover effects from the reference site.",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-contact-section-to-match-the-reference-portfolio-s-contact-layout-clean-layout-with-contact-info-on-one-side-and-the-form-on-the-other-matching-form-field-styles-button-design-and-section-typography-from-the-reference-site-retain-all-existing-backend-form-submission-functionality-linkedin-url-https-www-linkedin-com-in-sajin-joseph-9471a9254-and-location-india",
+      "title": "Redesign the Contact section to match the reference portfolio's contact layout: clean layout with contact info on one side and the form on the other, matching form field styles, button design, and section typography from the reference site. Retain all existing backend form submission functionality, LinkedIn URL (https://www.linkedin.com/in/sajin-joseph-9471a9254), and location (India).",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-redesign-the-footer-to-match-the-reference-portfolio-s-footer-minimal-clean-footer-with-name-brand-quick-links-social-icons-and-copyright-notice-match-the-reference-site-s-footer-font-size-spacing-and-background",
+      "title": "Redesign the Footer to match the reference portfolio's footer: minimal, clean footer with name/brand, quick links, social icons, and copyright notice. Match the reference site's footer font size, spacing, and background.",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-global-css-frontend-src-index-css-and-frontend-tailwind-config-js-to-replace-the-dark-navy-teal-oklch-color-tokens-with-the-new-color-palette-matching-the-reference-portfolio-update-font-imports-to-match-the-reference-site-s-typography-if-different-from-the-current-setup",
+      "title": "Update the global CSS (frontend/src/index.css and frontend/tailwind.config.js) to replace the dark navy/teal OKLCH color tokens with the new color palette matching the reference portfolio. Update font imports to match the reference site's typography if different from the current setup.",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-and-add-a-professional-circular-profile-photo-placeholder-image-for-the-hero-section-styled-to-match-the-reference-portfolio-s-profile-image-presentation-circular-crop-clean-background-suitable-for-a-light-themed-portfolio",
+      "title": "Generate and add a professional circular profile photo placeholder image for the Hero section styled to match the reference portfolio's profile image presentation (circular crop, clean background, suitable for a light-themed portfolio).",
+      "reqIds": [
+        "REQ-30"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-profile-photo-placeholder-in-the-hero-section-with-the-uploaded-real-photo-of-sajin-joseph-profile-photo-dim-500x500-png-displayed-as-a-circular-cropped-image-consistent-with-the-existing-hero-layout",
+      "title": "Replace the current profile photo placeholder in the Hero section with the uploaded real photo of Sajin Joseph (profile-photo.dim_500x500.png), displayed as a circular-cropped image consistent with the existing hero layout.",
+      "reqIds": [
+        "REQ-31"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hire-me-button-in-the-navigation-component-and-any-hire-me-cta-button-in-the-hero-section-to-link-to-https-www-linkedin-com-in-sajin-joseph-9471a9254-skipredirect-true-opening-in-a-new-tab",
+      "title": "Update the 'Hire Me' button in the Navigation component and any 'Hire Me' CTA button in the Hero section to link to https://www.linkedin.com/in/sajin-joseph-9471a9254/?skipRedirect=true, opening in a new tab.",
+      "reqIds": [
+        "REQ-32"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-hero-section-content-to-reflect-sajin-joseph-s-actual-professional-identity-from-his-resume-and-cover-letter-replace-the-current-placeholder-headline-tagline-role-description-stats-years-of-experience-projects-completed-certifications-and-location-with-accurate-details-drawn-from-his-resume-ensure-the-name-sajin-joseph-remains-as-the-main-headline-and-update-the-subtitle-role-description-to-match-his-actual-job-title-and-specialisation",
+      "title": "Update the Hero section content to reflect Sajin Joseph's actual professional identity from his resume and cover letter. Replace the current placeholder headline, tagline, role description, stats (years of experience, projects completed, certifications), and location with accurate details drawn from his resume. Ensure the name 'Sajin Joseph' remains as the main headline, and update the subtitle/role description to match his actual job title and specialisation.",
+      "reqIds": [
+        "REQ-33"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-about-me-section-with-sajin-joseph-s-real-professional-bio-paragraph-career-philosophy-mission-statement-and-key-traits-or-values-as-described-in-his-resume-and-cover-letter-replace-any-placeholder-text-with-accurate-biographical-content-update-the-stat-badges-years-of-experience-projects-certifications-with-real-figures",
+      "title": "Update the About Me section with Sajin Joseph's real professional bio paragraph, career philosophy/mission statement, and key traits or values as described in his resume and cover letter. Replace any placeholder text with accurate biographical content. Update the stat badges (years of experience, projects, certifications) with real figures.",
+      "reqIds": [
+        "REQ-34"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-skills-expertise-section-with-sajin-joseph-s-actual-technical-and-professional-skills-listed-in-his-resume-replace-placeholder-skill-names-and-descriptions-with-real-skills-accurate-competency-descriptions-and-appropriate-icons-where-applicable-retain-the-existing-card-grid-layout",
+      "title": "Update the Skills & Expertise section with Sajin Joseph's actual technical and professional skills listed in his resume. Replace placeholder skill names and descriptions with real skills, accurate competency descriptions, and appropriate icons where applicable. Retain the existing card grid layout.",
+      "reqIds": [
+        "REQ-35"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-work-experience-career-timeline-section-with-sajin-joseph-s-actual-employment-history-from-his-resume-replace-placeholder-job-titles-company-names-durations-and-responsibilities-achievements-with-real-data-include-all-relevant-roles-in-chronological-order-with-accurate-dates-and-key-achievements-per-role",
+      "title": "Update the Work Experience / Career Timeline section with Sajin Joseph's actual employment history from his resume. Replace placeholder job titles, company names, durations, and responsibilities/achievements with real data. Include all relevant roles in chronological order, with accurate dates and key achievements per role.",
+      "reqIds": [
+        "REQ-36"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-projects-portfolio-section-with-sajin-joseph-s-real-projects-or-accomplishments-from-his-resume-replace-placeholder-project-titles-descriptions-technology-tags-and-outcome-highlights-with-accurate-details-retain-the-existing-card-grid-layout",
+      "title": "Update the Projects / Portfolio section with Sajin Joseph's real projects or accomplishments from his resume. Replace placeholder project titles, descriptions, technology tags, and outcome highlights with accurate details. Retain the existing card grid layout.",
+      "reqIds": [
+        "REQ-37"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-contact-section-s-contact-details-panel-with-sajin-joseph-s-real-professional-email-address-from-his-resume-or-cover-letter-retain-the-existing-linkedin-url-https-www-linkedin-com-in-sajin-joseph-9471a9254-and-location-india-keep-the-contact-form-and-backend-submission-functionality-intact",
+      "title": "Update the Contact section's contact details panel with Sajin Joseph's real professional email address from his resume or cover letter. Retain the existing LinkedIn URL (https://www.linkedin.com/in/sajin-joseph-9471a9254) and location (India). Keep the contact form and backend submission functionality intact.",
+      "reqIds": [
+        "REQ-38"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-s-contact-details-and-any-descriptive-tagline-or-bio-snippet-to-match-sajin-joseph-s-real-information-from-the-resume-ensure-the-copyright-notice-remains-2024-sajin-joseph-all-rights-reserved-and-all-quick-links-and-social-icons-remain-intact",
+      "title": "Update the Footer's contact details and any descriptive tagline or bio snippet to match Sajin Joseph's real information from the resume. Ensure the copyright notice remains '© 2024 Sajin Joseph. All rights reserved.' and all quick links and social icons remain intact.",
+      "reqIds": [
+        "REQ-39"
+      ],
+      "version": 1
     }
   ],
   "new_feature_requests": [
     {
-      "id": "AR-1",
-      "summary": "Rebuild upsmartsolutions.com website with modern/latest tech stack",
+      "id": "AR-11",
+      "summary": "Generate a personal portfolio/work profile website for Sajin Joseph based on their LinkedIn profile",
       "reqIds": [],
       "status": "pending"
     },
     {
-      "id": "AR-10",
-      "summary": "Store contact form submissions in the backend canister. Expose a `submitContactForm` update method accepting name, email, subject, and message fields, and a `getContactSubmissions` query method returning all submissions.",
-      "reqIds": [
-        "REQ-9"
-      ],
+      "id": "AR-12",
+      "summary": "Regenerate the portfolio site to match the style and layout of the reference portfolio at https://adharvkt.github.io/portfolio/",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-13",
+      "summary": "Add real profile photo for Sajin Joseph in the hero section",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-14",
+      "summary": "Link 'Hire Me' button to LinkedIn profile: linkedin.com/in/sajin-joseph-9471a9254/?skipRedirect=true",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-15",
+      "summary": "Update all portfolio content (bio, skills, experience, projects, contact) to match the user's actual resume and cover letter",
+      "reqIds": [],
       "status": "pending"
     }
   ],

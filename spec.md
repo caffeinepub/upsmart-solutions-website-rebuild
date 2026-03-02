@@ -1,18 +1,15 @@
 # Specification
 
 ## Summary
-**Goal:** Build a modern single-page marketing website for UpSmart Solutions with a dark navy and teal color palette, smooth scroll navigation, and a backend contact form submission store.
+**Goal:** Replace all placeholder and generic content across the portfolio with accurate, real information drawn from Sajin Joseph's resume and cover letter, without changing any visual design or layout.
 
 **Planned changes:**
-- Sticky top navigation bar with logo, nav links (Home, Services, About, Contact), CTA button, and mobile hamburger menu
-- Hero section with bold headline, subheadline, CTA button, and tech-themed background image
-- Services section with 4+ responsive cards (icon, title, description) in a grid layout
-- About Us section with company description, mission statement, key values, and supporting illustration (two-column on desktop)
-- Why Choose Us section with 4+ differentiators displayed as icon + short text items
-- Testimonials section with 3–4 client quote cards (quote, name, role/company)
-- Contact Us section with a form (Name, Email, Subject, Message) with basic validation and success message, plus company contact details
-- Footer with company name, quick links, social media icons, and copyright notice
-- Consistent dark navy/teal theme with modern sans-serif typography and scroll-triggered animations on hero and services sections
-- Backend canister with `submitContactForm` update method and `getContactSubmissions` query method storing submissions in stable storage
+- Update Hero section: job title, professional tagline, years of experience, projects completed, certifications count, and location to match the resume
+- Update About Me section: professional bio paragraph, career philosophy/mission statement, trait/value cards, and stat badges with real figures from the resume
+- Update Skills & Expertise section: replace all placeholder skill cards with real skills, accurate descriptions, and competency details from the resume
+- Update Work Experience / Career Timeline: replace all placeholder entries with real job titles, company names, employment dates, responsibilities, and achievements in chronological order
+- Update Projects / Portfolio section: replace placeholder project cards with real projects, accurate descriptions, technology tags, and outcome highlights from the resume
+- Update Contact section: replace placeholder email with Sajin Joseph's real email; keep LinkedIn URL, India location, and contact form functionality unchanged
+- Update Footer: replace placeholder email and tagline/bio snippet with real resume data; keep copyright notice, quick links, and social icons unchanged
 
-**User-visible outcome:** Visitors can browse a professional single-page website for UpSmart Solutions, explore services, read about the company, and submit a contact form whose data is persisted on-chain.
+**User-visible outcome:** Visitors to the portfolio will see accurate, real professional information about Sajin Joseph throughout every section of the site, with no placeholder or generic content remaining.
